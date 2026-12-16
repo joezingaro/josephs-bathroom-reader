@@ -1,0 +1,16 @@
+{
+  "name": "reader-os",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.js",
+    "serve": "node scripts/serve.js",
+    "schedule": "node scripts/schedule.js",
+    "images": "node scripts/images.js",
+    "check": "node scripts/check.js",
+    "source": "node scripts/source.js"
+  }
+}
